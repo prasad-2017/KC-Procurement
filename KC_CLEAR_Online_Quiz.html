@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>KC CLEAR Procurement Quiz</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background-color: #f9f9f9; }
+        h1 { text-align: center; color: #2c3e50; }
+        .quiz-container { max-width: 800px; margin: auto; background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        .question { margin-bottom: 15px; }
+        .options label { display: block; margin-bottom: 8px; }
+        .submit-btn { background-color: #2980b9; color: #fff; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; }
+        .submit-btn:hover { background-color: #3498db; }
+        .result { margin-top: 20px; font-size: 18px; }
+        .correct { color: green; font-weight: bold; }
+        .incorrect { color: red; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>KC CLEAR Procurement Quiz</h1>
+    <div class="quiz-container">
+        <form id="quizForm">
+<div class="question"><p><strong>1. What is the primary objective of K-C Procurement?</strong></p><label><input type="radio" name="q1" value="A"> A) To minimize supplier base</label><label><input type="radio" name="q1" value="B"> B) To achieve sustainable competitive advantage</label><label><input type="radio" name="q1" value="C"> C) To reduce payment terms globally</label><label><input type="radio" name="q1" value="D"> D) To eliminate all third-party services</label></div><div class="question"><p><strong>2. Which tool is used to manage Delegation of Authority (DOA) records?</strong></p><label><input type="radio" name="q2" value="A"> A) SAP Ariba</label><label><input type="radio" name="q2" value="B"> B) COVAMS</label><label><input type="radio" name="q2" value="C"> C) ETQ Reliance</label><label><input type="radio" name="q2" value="D"> D) Archer</label></div><div class="question"><p><strong>3. What is the global minimum standard payment term for Indirect Materials and Services?</strong></p><label><input type="radio" name="q3" value="A"> A) 60 days</label><label><input type="radio" name="q3" value="B"> B) 90 days</label><label><input type="radio" name="q3" value="C"> C) 120 days</label><label><input type="radio" name="q3" value="D"> D) 150 days</label></div><div class="question"><p><strong>4. Which of the following is NOT an Exempt Transaction?</strong></p><label><input type="radio" name="q4" value="A"> A) Utility Costs</label><label><input type="radio" name="q4" value="B"> B) Trade Promotion Spend</label><label><input type="radio" name="q4" value="C"> C) Major Equipment Purchase</label><label><input type="radio" name="q4" value="D"> D) Government Fees</label></div><div class="question"><p><strong>5. What is the competitive bidding threshold for APAC region?</strong></p><label><input type="radio" name="q5" value="A"> A) $10,000</label><label><input type="radio" name="q5" value="B"> B) $20,000</label><label><input type="radio" name="q5" value="C"> C) $50,000</label><label><input type="radio" name="q5" value="D"> D) $100,000</label></div><div class="question"><p><strong>6. Which document is mandatory before sharing confidential information with a supplier?</strong></p><label><input type="radio" name="q6" value="A"> A) Purchase Order</label><label><input type="radio" name="q6" value="B"> B) Non-Disclosure Agreement (NDA)</label><label><input type="radio" name="q6" value="C"> C) Letter of Intent</label><label><input type="radio" name="q6" value="D"> D) Supplier Code of Conduct</label></div><div class="question"><p><strong>7. Which of the following is a requirement under Supplier Social Compliance Standards?</strong></p><label><input type="radio" name="q7" value="A"> A) Allow child labor under 14 years</label><label><input type="radio" name="q7" value="B"> B) Prohibit forced labor and abuse</label><label><input type="radio" name="q7" value="C"> C) Ignore environmental laws</label><label><input type="radio" name="q7" value="D"> D) Allow discrimination in hiring</label></div><div class="question"><p><strong>8. Which contracts are automatically considered Non-Routine?</strong></p><label><input type="radio" name="q8" value="A"> A) Any contract under $50,000</label><label><input type="radio" name="q8" value="B"> B) Any contract over 3 years without termination rights</label><label><input type="radio" name="q8" value="C"> C) All POs for indirect materials</label><label><input type="radio" name="q8" value="D"> D) All contracts using K-C templates</label></div><div class="question"><p><strong>9. What is the global monthly credit limit for a Purchasing Card (P-Card)?</strong></p><label><input type="radio" name="q9" value="A"> A) $10,000</label><label><input type="radio" name="q9" value="B"> B) $25,000</label><label><input type="radio" name="q9" value="C"> C) $50,000</label><label><input type="radio" name="q9" value="D"> D) $75,000</label></div><div class="question"><p><strong>10. Which program is designed to strengthen supply chain security?</strong></p><label><input type="radio" name="q10" value="A"> A) NGS Framework</label><label><input type="radio" name="q10" value="B"> B) C-TPAT and AEO</label><label><input type="radio" name="q10" value="C"> C) Vendor Risk Management</label><label><input type="radio" name="q10" value="D"> D) Supplier Collaboration Program</label></div><div class="question"><p><strong>11. Which of the following is a requirement for Vendor Due Diligence?</strong></p><label><input type="radio" name="q11" value="A"> A) Only for vendors with annual spend above $1M</label><label><input type="radio" name="q11" value="B"> B) Only for vendors supplying raw materials</label><label><input type="radio" name="q11" value="C"> C) For all non-exempt vendors before adding to Vendor Master</label><label><input type="radio" name="q11" value="D"> D) Only for vendors in North America</label></div><div class="question"><p><strong>12. What is the global standard minimum payment term for Direct Materials?</strong></p><label><input type="radio" name="q12" value="A"> A) 90 days</label><label><input type="radio" name="q12" value="B"> B) 120 days</label><label><input type="radio" name="q12" value="C"> C) 135 days</label><label><input type="radio" name="q12" value="D"> D) 150 days</label></div><div class="question"><p><strong>13. Which of the following is considered a Non-Routine Contract?</strong></p><label><input type="radio" name="q13" value="A"> A) A 2-year contract for office supplies</label><label><input type="radio" name="q13" value="B"> B) A contract that includes intellectual property licensing</label><label><input type="radio" name="q13" value="C"> C) A PO for indirect materials under $50,000</label><label><input type="radio" name="q13" value="D"> D) A standard NDA with no amendments</label></div><div class="question"><p><strong>14. Which program is designed to ensure strategic supplier partnerships and innovation?</strong></p><label><input type="radio" name="q14" value="A"> A) Vendor Risk Management Program</label><label><input type="radio" name="q14" value="B"> B) Supplier Collaboration Program</label><label><input type="radio" name="q14" value="C"> C) Negotiation Gold Standard (NGS)</label><label><input type="radio" name="q14" value="D"> D) Global Payment Terms Policy</label></div><div class="question"><p><strong>15. Which contracts require a Certificate of Insurance (COI)?</strong></p><label><input type="radio" name="q15" value="A"> A) All contracts</label><label><input type="radio" name="q15" value="B"> B) Only low-risk contracts</label><label><input type="radio" name="q15" value="C"> C) High-risk contracts and all warehouse contracts</label><label><input type="radio" name="q15" value="D"> D) Contracts under $10,000</label></div>
+            <button type="button" class="submit-btn" onclick="checkAnswers()">Submit</button>
+        </form>
+        <div class="result" id="result"></div>
+    </div>
+    <script>
+        const answers = {"q1":"B","q2":"B","q3":"C","q4":"C","q5":"B","q6":"B","q7":"B","q8":"B","q9":"C","q10":"B","q11":"C","q12":"C","q13":"B","q14":"B","q15":"C"};
+
+        function checkAnswers() {
+            let score = 0;
+            const form = document.getElementById('quizForm');
+            const resultDiv = document.getElementById('result');
+            const formData = new FormData(form);
+            let output = '<h2>Your Results:</h2>';
+            for (let i = 1; i <= 15; i++) {
+                const userAnswer = formData.get('q' + i);
+                if (userAnswer === answers['q' + i]) {
+                    score++;
+                    output += '<p>' + i + '. Correct (' + answers['q' + i] + ')</p>';
+                } else {
+                    output += '<p>' + i + '. Incorrect (Correct: ' + answers['q' + i] + ')</p>';
+                }
+            }
+            output += '<p><strong>Your Score: ' + score + '/15</strong></p>';
+            resultDiv.innerHTML = output;
+        }
+    </script>
+</body>
+</html>
